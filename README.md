@@ -1,25 +1,4 @@
-task-tracker/
-│
-├── backend/                 # Spring Boot application
-│   ├── src/main/java        # Java source code
-│   ├── src/main/resources   # application.properties, configs
-│   ├── Dockerfile
-│   └── pom.xml
-│
-├── frontend/                # React application
-│   ├── src
-│   ├── public
-│   ├── package.json
-│   └── Dockerfile
-│
-├── database/
-│   └── schema.sql           # DB scripts if needed
-│
-├── docker/
-│   └── docker-compose.yml   # Run backend, frontend, and PostgreSQL
-│
-├── docs/                    # Documentation
-│   └── project-architecture.md
-│
-├── README.md                # Project description
-└── .gitignore
+Developed a Task Tracker web application using Spring Boot (backend), React (frontend), and PostgreSQL (database) following a layered architecture.
+Implemented RESTful APIs to perform CRUD operations for managing task lists and individual tasks.
+Integrated Maven for dependency management and Docker for containerized deployment to ensure consistent development and runtime environments.
+Enabled efficient task creation, updating, deletion, and tracking, improving task management through a responsive UI and scalable backend services.
